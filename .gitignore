@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Data artifacts
+data/uploads/*
+!data/uploads/.gitkeep
+data/faiss/*
+!data/faiss/.gitkeep
+data/extracted/*
+!data/extracted/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.log
